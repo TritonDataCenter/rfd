@@ -358,12 +358,12 @@ However, Kubernetes has since replaced Mesos+Marathon as the default solution in
 
 Additionally, Kubernetes offers features not found natively in Mesos+Marathon, or at least not in earlier versions before Kubernetes took Mesos+Marathon's place:
 
-- [Kube-proxy](https://kubernetes.io/docs/admin/kube-proxy/) load-balancing
+- [Kube-proxy](https://kubernetes.io/docs/reference/command-line-tools-reference/kube-proxy/) load-balancing
 - DNS-based discovery (also present in Docker for the past year)
 
 In practice, Kubernetes is also used in conjunction with a variety of additional tools, sometimes commercial, for logging, monitoring, and network virtualization.
 
-If the container is viewed as a type of compute virtualization, then users running Kubernetes (or any other CaaS platform) are effectively duplicating many of the services of a cloud on top of the cloud they run it on. The Linux kernel and its namespaces take the place of a hypervisor and hardware virtual machines. The [Kubernetes controller](https://kubernetes.io/docs/admin/kube-controller-manager/) (one HA set per cluster) and [Kublet](https://kubernetes.io/docs/admin/kubelet/) (on each node) form the control plane and do the work of cluster management. This layering of a cloud creates some complexity, as [highlighted by Charity Majors](https://twitter.com/mipsytipsy/status/826241609972932608) and [Kris Nova](https://twitter.com/Kris__Nova/status/848960871665725443):
+If the container is viewed as a type of compute virtualization, then users running Kubernetes (or any other CaaS platform) are effectively duplicating many of the services of a cloud on top of the cloud they run it on. The Linux kernel and its namespaces take the place of a hypervisor and hardware virtual machines. The [Kubernetes controller](https://kubernetes.io/docs/reference/command-line-tools-reference/kube-controller-manager/) (one HA set per cluster) and [Kublet](https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet/) (on each node) form the control plane and do the work of cluster management. This layering of a cloud creates some complexity, as [highlighted by Charity Majors](https://twitter.com/mipsytipsy/status/826241609972932608) and [Kris Nova](https://twitter.com/Kris__Nova/status/848960871665725443):
 
 ![Charity Majors discovering the challenges of Kubernetes on AWS](./_assets/mipsytipsy-tweet.png)
 
